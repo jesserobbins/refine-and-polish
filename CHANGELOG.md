@@ -6,6 +6,8 @@ follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-29
+
 ### Fixed
 
 - Reworded the `SKILL.md` frontmatter description so it no longer contains
@@ -145,7 +147,8 @@ skill as a standalone, self-installing Claude Code plugin.
 - Assumes subscription-backed reviewers. The "reviewer unavailable" handling
   refuses API-key fallback on purpose.
 
-[Unreleased]: https://github.com/jesserobbins/refine-and-polish/compare/v0.2.1...HEAD
+[Unreleased]: https://github.com/jesserobbins/refine-and-polish/compare/v0.3.0...HEAD
+[0.3.0]: https://github.com/jesserobbins/refine-and-polish/releases/tag/v0.3.0
 [0.2.1]: https://github.com/jesserobbins/refine-and-polish/releases/tag/v0.2.1
 [0.2.0]: https://github.com/jesserobbins/refine-and-polish/releases/tag/v0.2.0
 [0.1.0]: https://github.com/jesserobbins/refine-and-polish/releases/tag/v0.1.0
