@@ -6,6 +6,13 @@ follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Fixed
+
+- Reworded the `SKILL.md` frontmatter description so it no longer contains
+  a `: ` sequence inside the unquoted YAML value; the `skills` CLI had
+  failed to parse the frontmatter ("Nested mappings are not allowed in
+  compact mappings") and skipped the skill when listing the repository.
+
 ### Changed
 
 - Closed a gap where `LOOP` was described as a finding type in the Type
